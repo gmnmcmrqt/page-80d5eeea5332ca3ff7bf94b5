@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4951fc2ad9f531bccd83c914",
+  "owner": "gmnmcmrqt",
+  "repo": "page-80d5eeea5332ca3ff7bf94b5",
+  "title": "佛跳墙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "80d5eeea5332ca3ff7bf94b5",
+      "a": "佛跳墙",
+      "b": "机场官网线路发布页",
+      "entity": "佛跳墙",
+      "brand": "佛跳墙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3d7c7c7a18c2d8309a972b4fa5189a4b3ffcdb4e2f69a597f6bbbcb616ebb3f4",
+      "content": {
+        "primary_entity": "佛跳墙",
+        "keyword1": "佛跳墙",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付从 ¥15 起，年付更划算。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并含 IPLC 专线与原生流媒体解锁，团队版每月 1000GB 流量支持 20 台设备，适合多人共享或小型团队。按设备安装客户端后导入订阅即可使用，节点覆盖普通线路与高带宽专线。",
+          "AI_HERO_SUBTITLE": "佛跳墙加速器多档套餐可选",
+          "AI_HERO_INTRO": "佛跳墙是一款面向海外访问场景的加速器，按流量与设备数划分基础版、旗舰版和团队版。基础版适合个人轻量使用，旗舰版增加 IPLC 专线和流媒体解锁，团队版面向多设备或小型团队。选择套餐后可参照客户端文档配置订阅。",
+          "AI_VISUAL_TITLE": "佛跳墙加速器",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "年付价格比月付更省",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备数量与订阅周期整理三项特点。",
+          "AI_FEATURE_TITLE_1": "套餐按流量分级",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量挑选。",
+          "AI_FEATURE_TITLE_2": "设备数对应套餐",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数选择。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统适配的客户端不同，按设备类型选择并导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB 流量与 3 台设备，旗舰版 ¥35/月含 300GB 流量、5 台设备及 IPLC 专线，团队版 ¥85/月含 1000GB 流量与 20 台设备。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择服务到配置订阅，三步完成基础使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "按每月流量和同时在线设备数，在基础版、旗舰版、团队版中挑选合适套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型是否匹配，旗舰版额外支持 IPLC 专线与流媒体解锁。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅配置，按照对应客户端文档完成连接参数设置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "佛跳墙基础版和旗舰版有哪些区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备，普通线路节点池；旗舰版每月 300GB 流量、5 台设备，增加 IPLC 专线游戏加速优化和全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，超出数量可能需要升级套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付哪个更划算？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付同档累计金额更省，适合长期使用。",
+          "AI_FAQ_QUESTION_4": "如何在自己的设备上导入订阅？",
+          "AI_FAQ_ANSWER_4": "先按设备系统选择对应客户端，在客户端内找到订阅导入入口，粘贴订阅地址后更新节点列表即可使用。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备，含 VIP 高带宽节点与企业定制路由，适合多人共享或小型团队日常使用。",
+          "AI_CLOSING_TITLE": "选对套餐再配置",
+          "AI_CLOSING_TEXT": "根据流量与设备数选定套餐，参照客户端文档完成订阅配置即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "4pwxgb.cn",
+    "host": "4pwxgb.cn"
+  },
+  "file_hashes": {
+    "index.html": "d74241b818947606056e31c7709d18c449473fd0b3e90cc65257ccc0f89a5d04",
+    "sitemap.xml": "50e39d0409030be4de9a853480d2adb5c846d0cce62cb799ca35dd39ece453e4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8363c649c5b3b22b9663a18f58df2c902f3677c09d5885f2cd37dabd8e3575cb",
+    "robots.txt": "59727c3d818a174afdd748a847b7441cd3a2e6ca70c56ce46a5c92bc89a45bf0",
+    "b529e082ae80c7a67e56105977689b32.txt": "60bd28a67b74ac7ae7d174dd9e824ad1a85cd195bc6785c3e178e23d24f1d0bc"
+  },
+  "revision": "56f43a5513b812477a8ab18952f712198f29d9508a8c20a1066d4d43ec29b904"
+}
